@@ -170,7 +170,7 @@ export default function ContactPage() {
             <div className="space-y-4 text-lg">
                 <div className="flex items-center gap-4 transition-colors duration-300 hover:text-primary">
                     <Mail className="h-6 w-6 text-primary" />
-                    <a href="mailto:contact@dataverse.com" className="hover:text-primary">contact@dataverse.com</a>
+                    <a href="mailto:contactdataverselabs@gmail.com" className="hover:text-primary">contactdataverselabs@gmail.com</a>
                 </div>
                 <div className="flex items-center gap-4 transition-colors duration-300 hover:text-primary">
                     <Phone className="h-6 w-6 text-primary" />
