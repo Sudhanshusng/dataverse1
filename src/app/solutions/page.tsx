@@ -19,11 +19,6 @@ const solutions = [
       'Integration with internal APIs and SaaS tools',
       'Context-aware memory management',
     ],
-    features: [
-      'Agents that "act" instead of just "answering"',
-      'Proprietary data stays within your perimeter',
-      'Scalable infrastructure for high-volume tasks',
-    ],
     cta: 'Get an AI Agent Demo',
     ctaLink: '/contact',
     image: PlaceHolderImages.find((img) => img.id === 'ai-assistant'),

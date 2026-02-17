@@ -1,3 +1,4 @@
+
 import Image from 'next/image';
 import Link from 'next/link';
 import { Card, CardContent, CardFooter, CardHeader, CardTitle } from '@/components/ui/card';
@@ -13,7 +14,7 @@ const blogPosts = [
     title: 'The Death of the Chatbot: Why Agents are the Future of Enterprise AI',
     description: 'Stop thinking about chatbots that answer questions. Start thinking about agents that execute entire workflows independently.',
     category: 'Agentic Era',
-    image: PlaceHolderImages.find((img) => img.id === 'blog-ai'),
+    image: PlaceHolderImages.find((img) => img.id === 'blog-agent-future'),
     author: 'Dataverse Strategy',
     date: 'Nov 12, 2023',
     href: '#',
@@ -23,7 +24,7 @@ const blogPosts = [
     title: 'Giving Your AI Hands: The Power of Tool-Use in Agentic Systems',
     description: 'An AI with reasoning but no tools is just a dreamer. We explore how to safely connect agents to your core business infrastructure.',
     category: 'Engineering',
-    image: PlaceHolderImages.find((img) => img.id === 'blog-data'),
+    image: PlaceHolderImages.find((img) => img.id === 'blog-tools'),
     author: 'Dataverse Team',
     date: 'Nov 05, 2023',
     href: '#',
@@ -33,8 +34,8 @@ const blogPosts = [
     title: 'Secure Agentic Ecosystems: Protecting Your Proprietary Logic',
     description: 'How to deploy autonomous agents without sacrificing data sovereignty or cybersecurity.',
     category: 'Security',
-    image: PlaceHolderImages.find((img) => img.id === 'blog-security'),
-    author: 'Dataverse Team',
+    image: PlaceHolderImages.find((img) => img.id === 'blog-security-ecosystem'),
+    author: 'Dataverse Strategy',
     date: 'Oct 28, 2023',
     href: '#',
     fullContent: `The biggest barrier to enterprise AI adoption isn't technology—it's trust. Deploying autonomous agents that can take actions in your environment introduces new security vectors. \n\nHow do you ensure an agent doesn't overstep its bounds? How do you prevent "prompt injection" from triggering unauthorized API calls? \n\nOur approach focuses on **Sovereign Agency**. This means deploying agents within your private cloud (VPC), using identity-based access controls for the agents themselves, and implementing real-time monitoring of all agent actions. We treat agents not just as software, but as users with specific permissions. By auditing every tool-call and using LLM-based supervisors to oversee execution, we create a secure ecosystem where agency can flourish without compromising safety.`,

@@ -1,3 +1,4 @@
+
 import Image from 'next/image';
 import Link from 'next/link';
 import { Card, CardContent, CardFooter, CardHeader, CardTitle } from '@/components/ui/card';
@@ -15,7 +16,7 @@ const caseStudies = [
     solution: "We deployed a custom 'Clearance Agent' that autonomously reads shipping manifests, validates against trade laws, and submits filings directly to customs APIs.",
     impact: "Processing time reduced from 48 hours to 12 minutes. Zero storage fee penalties since deployment.",
     techStack: ["Agentic Loops", "OCR-Agency", "Regulatory Memory"],
-    image: PlaceHolderImages.find((img) => img.id === 'case-study-hr'),
+    image: PlaceHolderImages.find((img) => img.id === 'logistics-agent'),
   },
   {
     client: "Tier-1 SaaS Enterprise",
@@ -24,7 +25,7 @@ const caseStudies = [
     solution: "A multi-agent system that monitors usage patterns and autonomously triggers personalized retention playbooks, including sending automated check-ins and discounting.",
     impact: "18% reduction in annual churn rate. CS teams re-focused on high-touch strategic accounts.",
     techStack: ["Predictive Agency", "CRM Integration", "Personalization Engine"],
-    image: PlaceHolderImages.find((img) => img.id === 'case-study-sales'),
+    image: PlaceHolderImages.find((img) => img.id === 'retention-agent'),
   },
   {
     client: "Manufacturing Group",
@@ -33,7 +34,7 @@ const caseStudies = [
     solution: "An agentic worker that monitors market prices, evaluates vendor reliability, and autonomously executes purchase orders within pre-set budget boundaries.",
     impact: "9% savings on raw material costs annually. 99% reduction in procurement manual hours.",
     techStack: ["Market Monitoring", "PO Agency", "Budget Logic"],
-    image: PlaceHolderImages.find((img) => img.id === 'case-study-invoice'),
+    image: PlaceHolderImages.find((img) => img.id === 'procurement-agent'),
   },
 ];
 

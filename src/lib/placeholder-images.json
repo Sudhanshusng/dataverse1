@@ -2,75 +2,69 @@
   "placeholderImages": [
     {
       "id": "hero-abstract",
-      "description": "Abstract image representing data and AI connections.",
-      "imageUrl": "https://images.unsplash.com/photo-1727434032773-afcd998375ba?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8YWJzdHJhY3QlMjBkYXRhfGVufDB8fHx8MTc2ODM5MTY1M3ww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "abstract data"
+      "description": "Abstract visualization of an autonomous AI neural network.",
+      "imageUrl": "https://images.unsplash.com/photo-1665690399857-9de8bbbeb108?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bmV1cmFsJTIwbmV0d29ya3xlbnwwfHx8fDE3NzEzNDU4Nzl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "neural network"
     },
     {
       "id": "ai-assistant",
-      "description": "A person interacting with a futuristic AI assistant interface on a transparent screen.",
-      "imageUrl": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=MnwzNTc5fDB8MXxzZWFyY2h8Mnx8ZGFzaGJvYXJkfGVufDB8fDB8fA&ixlib=rb-4.0.3&q=80&w=1080",
-      "imageHint": "ai assistant"
-    },
-    {
-      "id": "data-engineering",
-      "description": "A complex network of glowing data pipelines and servers in a modern data center.",
-      "imageUrl": "https://images.unsplash.com/photo-1542744173-8e7e53415bb0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=MnwzNTc5fDB8MXxzZWFyY2h8NHx8b2ZmaWNlJTIwbWVldGluZ3xlbnwwfHwwfHw&ixlib=rb-4.0.3&q=80&w=1080",
-      "imageHint": "data center"
+      "description": "A sophisticated digital human interface representing an AI agent.",
+      "imageUrl": "https://images.unsplash.com/photo-1625314887424-9f190599bd56?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxhaSUyMHJvYm90fGVufDB8fHx8MTc3MTM0NjI2NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "ai robot"
     },
     {
       "id": "ai-automation",
-      "description": "Robotic arms and digital interfaces working together seamlessly in a smart factory setting.",
-      "imageUrl": "https://images.unsplash.com/photo-1677442135703-1787eea5ce01?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxhdXRvbWF0aW9ufGVufDB8fHx8MTcyODQ3NzAwNXww&ixlib=rb-4.0.3&q=80&w=1080",
-      "imageHint": "robotic automation"
+      "description": "Robotic arms representing autonomous execution of industrial workflows.",
+      "imageUrl": "https://images.unsplash.com/photo-1643359905563-f747213c9703?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxyb2JvdGljJTIwYXJtfGVufDB8fHx8MTc3MTI5MzUxMXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "robotic arm"
     },
     {
       "id": "cybersecurity",
-      "description": "A digital shield deflecting cyber threats in a matrix-like environment, representing data protection.",
-      "imageUrl": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=MnwzNTc5fDB8MXxzZWFyY2h8MTF8fGN5YmVyc2VjdXJpdHl8ZW58MHx8MHx8&ixlib=rb-4.0.3&q=80&w=1080",
-      "imageHint": "digital security"
+      "description": "A glowing digital shield representing secure, private AI perimeters.",
+      "imageUrl": "https://images.unsplash.com/photo-1559581958-df379578606a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxjeWJlciUyMHNlY3VyaXR5fGVufDB8fHx8MTc3MTIyNzM4NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cyber security"
     },
     {
-      "id": "case-study-hr",
-      "description": "Image for an HR AI bot case study.",
-      "imageUrl": "https://images.unsplash.com/photo-1543269865-cbf427effbad?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHx0ZWFtJTIwY29sbGFib3JhdGlvbnxlbnwwfHx8fDE3Njg0NDIwNzZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "team collaboration"
+      "id": "logistics-agent",
+      "description": "Autonomous shipping containers representing global logistics agency.",
+      "imageUrl": "https://images.unsplash.com/photo-1605745341112-85968b19335b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjYXJnbyUyMHNoaXB8ZW58MHx8fHwxNzcxMjUwNjE0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cargo ship"
     },
     {
-      "id": "case-study-sales",
-      "description": "Image for a sales analytics data warehouse case study.",
-      "imageUrl": "https://images.unsplash.com/photo-1758691736542-c437fea2c673?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxzYWxlcyUyMGNoYXJ0fGVufDB8fHx8MTc2ODQ2NDc4M3ww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "sales chart"
+      "id": "retention-agent",
+      "description": "Visualizing customer connection and churn mitigation agents.",
+      "imageUrl": "https://images.unsplash.com/photo-1600880292089-90a7e086ee0c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxjdXN0b21lciUyMHN1Y2Nlc3N8ZW58MHx8fHwxNzcxMzQ2MjY1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "customer success"
     },
     {
-      "id": "case-study-invoice",
-      "description": "Image for an AI invoice automation case study.",
-      "imageUrl": "https://images.unsplash.com/photo-1626937683469-88b0bfb4ec19?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxkb2N1bWVudHMlMjBpbnZvaWNlfGVufDB8fHx8MTc2ODQ2NDc4M3ww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "documents invoice"
+      "id": "procurement-agent",
+      "description": "Autonomous factory line representing procurement and supply chain agency.",
+      "imageUrl": "https://images.unsplash.com/photo-1567789884554-0b844b597180?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzbWFydCUyMGZhY3Rvcnl8ZW58MHx8fHwxNzcxMzQ2MjY1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "smart factory"
     },
     {
       "id": "about-founder",
-      "description": "A portrait style image for the about page.",
-      "imageUrl": "https://images.unsplash.com/photo-1544168190-79c17527004f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cHJvZmVzc2lvbmFsJTIwcG9ydHJhaXR8ZW58MHx8fHwxNzY4Mzk4NzcyfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "professional portrait"
+      "description": "Professional team portrait in a high-tech lab environment.",
+      "imageUrl": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx0ZWNoJTIwdGVhbXxlbnwwfHx8fDE3NzEzNDYyNjV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "tech team"
     },
     {
-      "id": "blog-ai",
-      "description": "Blog post image for AI in business.",
-      "imageUrl": "https://images.unsplash.com/photo-1616587656977-ac36a5a430bc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxidXNpbmVzcyUyMG1lZXRpbmd8ZW58MHx8fHwxNzY4NDYzNzkwfDA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "business meeting"
+      "id": "blog-agent-future",
+      "description": "Concept art of a digital brain representing the future of agency.",
+      "imageUrl": "https://images.unsplash.com/photo-1480603509257-c0bfc8135e13?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxkaWdpdGFsJTIwYnJhaW58ZW58MHx8fHwxNzcxMzQxMTg0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "digital brain"
     },
     {
-      "id": "blog-data",
-      "description": "Blog post image for data engineering.",
-      "imageUrl": "https://images.unsplash.com/photo-1639066648921-82d4500abf1a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8c2VydmVyJTIwcm9vbXxlbnwwfHx8fDE3Njg0MjI0Mzd8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "server room"
+      "id": "blog-tools",
+      "description": "Visualizing AI agents using digital tools and APIs.",
+      "imageUrl": "https://images.unsplash.com/photo-1610986603166-f78428624e76?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxhcGklMjBjb2RlfGVufDB8fHx8MTc3MTM0NjI2NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "api code"
     },
     {
-      "id": "blog-security",
-      "description": "Blog post image for cloud security.",
-      "imageUrl": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjeWJlciUyMHNlY3VyaXR5fGVufDB8fHx8MTc2ODQ0NjgwNnww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "cyber security"
+      "id": "blog-security-ecosystem",
+      "description": "Encrypted data flowing through a secure AI ecosystem.",
+      "imageUrl": "https://images.unsplash.com/photo-1767972464040-8bfee42d7bed?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxkYXRhJTIwZW5jcnlwdGlvbnxlbnwwfHx8fDE3NzEzMzk4NDR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "data encryption"
     }
   ]
 }
