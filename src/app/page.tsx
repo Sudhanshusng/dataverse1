@@ -1,258 +1,217 @@
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
-import { PlaceHolderImages } from '@/lib/placeholder-images';
-import {
-  ArrowRight,
-  BrainCircuit,
-  Cloud,
-  Database,
-  Factory,
-  FastForward,
-  HeartPulse,
-  Landmark,
-  Play,
-  Rocket,
-  Scale,
-  ShieldCheck,
-  ShoppingCart,
-  Zap,
+import { 
+  ArrowRight, 
+  Bot, 
+  Cpu, 
+  Zap, 
+  ShieldCheck, 
+  Workflow,
+  Layers,
+  Sparkles,
+  Quote
 } from 'lucide-react';
-import Image from 'next/image';
 import Link from 'next/link';
+import { Badge } from '@/components/ui/badge';
 
-const coreOfferings = [
+const businessQuotes = [
   {
-    icon: <BrainCircuit className="h-8 w-8 text-primary" />,
-    title: 'AI Knowledge Assistants (RAG Agents)',
-    description: 'Custom AI assistants trained on your business data.',
-    href: '/solutions#ai-assistants',
+    text: "Manual processes are the hidden tax on your company's growth and innovation.",
+    author: "Operational Efficiency Lead"
   },
   {
-    icon: <Database className="h-8 w-8 text-primary" />,
-    title: 'Data Engineering & Analytics Platforms',
-    description: 'Modern data platforms that scale with your business.',
-    href: '/solutions#data-platforms',
+    text: "The future of work isn't humans doing tasks; it's humans managing intelligent agents.",
+    author: "AI Strategy Consultant"
   },
   {
-    icon: <Zap className="h-8 w-8 text-primary" />,
-    title: 'AI Automation for Business',
-    description: 'Automate your business processes with AI.',
-    href: '/solutions#ai-automation',
-  },
-  {
-    icon: <ShieldCheck className="h-8 w-8 text-primary" />,
-    title: 'Secure Cloud & Data Systems',
-    description: 'Secure your data, AI, and cloud infrastructure.',
-    href: '/solutions#cloud-security',
-  },
+    text: "What you're missing isn't data; it's the intelligence to act on it in real-time.",
+    author: "Digital Transformation Officer"
+  }
 ];
 
-const whyDataverse = [
-  { icon: <FastForward className="h-6 w-6 text-primary" />, text: 'Agile development process' },
-  { icon: <ShieldCheck className="h-6 w-6 text-primary" />, text: 'Security-focused approach' },
-  { icon: <BrainCircuit className="h-6 w-6 text-primary" />, text: 'Experienced data engineering' },
-  { icon: <Cloud className="h-6 w-6 text-primary" />, text: 'Cloud-native architecture' },
-  { icon: <Zap className="h-6 w-6 text-primary" />, text: 'Business-focused solutions' },
+const offerings = [
+  {
+    icon: <Bot className="h-10 w-10 text-primary" />,
+    title: 'Custom AI Agentic Services',
+    description: 'We build autonomous agents that live in your workflows, making decisions and executing tasks just like a specialized team member.',
+    href: '/solutions#ai-agents',
+    tag: 'Next-Gen'
+  },
+  {
+    icon: <Zap className="h-10 w-10 text-primary" />,
+    title: 'Intelligent Process Automation',
+    description: 'Bridge the gap between static data and dynamic action. Our agents automate complex decision-making loops, not just simple clicks.',
+    href: '/solutions#automation',
+    tag: 'Efficiency'
+  },
+  {
+    icon: <ShieldCheck className="h-10 w-10 text-primary" />,
+    title: 'Secure Agentic Ecosystems',
+    description: 'Security-first AI infrastructure. We ensure your proprietary business logic and data remain isolated and protected.',
+    href: '/solutions#security',
+    tag: 'Trusted'
+  }
 ];
-
-const industries = [
-  { icon: <Rocket className="h-8 w-8" />, name: 'SaaS & Startups' },
-  { icon: <Landmark className="h-8 w-8" />, name: 'FinTech' },
-  { icon: <HeartPulse className="h-8 w-8" />, name: 'Healthcare' },
-  { icon: <Scale className="h-8 w-8" />, name: 'Legal' },
-  { icon: <Factory className="h-8 w-8" />, name: 'Manufacturing' },
-  { icon: <ShoppingCart className="h-8 w-8" />, name: 'E-commerce' },
-];
-
-const processSteps = [
-    {
-      step: '01',
-      title: 'Discovery',
-      description: 'We start by understanding your goals and challenges.',
-    },
-    {
-      step: '02',
-      title: 'Design',
-      description: 'We create a blueprint for a scalable solution.',
-    },
-    {
-      step: '03',
-      title: 'Develop',
-      description: 'We build and test your system iteratively.',
-    },
-    {
-      step: '04',
-      title: 'Deploy',
-      description: 'We roll out the solution into your production environment.',
-    },
-  ];
 
 export default function Home() {
-  const heroImage = PlaceHolderImages.find((img) => img.id === 'hero-abstract');
-
   return (
-    <div className="flex flex-col items-center">
-      <section className="relative w-full overflow-hidden bg-background">
-        <div 
-          className="absolute inset-0 z-0" 
-          style={{
-            backgroundImage: 'linear-gradient(to right, hsla(var(--border)) 1px, transparent 1px), linear-gradient(to bottom, hsla(var(--border)) 1px, transparent 1px)',
-            backgroundSize: '40px 40px',
-            opacity: 0.3,
-          }}
-        ></div>
-        <div className="relative z-10 container mx-auto flex flex-col items-center justify-center space-y-8 px-4 py-20 text-center sm:py-24 lg:px-8 min-h-[60vh]">
-            <div className="inline-flex items-center gap-2 rounded-full border border-primary/50 bg-primary/10 px-4 py-1.5 text-sm font-medium text-primary animate-in fade-in-up duration-500">
-              <span className="relative flex h-2 w-2">
-                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary/75 opacity-75"></span>
-                <span className="relative inline-flex rounded-full h-2 w-2 bg-primary"></span>
-              </span>
-              Enterprise-Grade Solutions
-            </div>
-            <h1 className="font-headline text-4xl font-bold tracking-tight md:text-5xl lg:text-6xl animate-in fade-in slide-in-from-top-8 duration-1000 ease-out">
-              <span className="bg-gradient-to-r from-blue-400 to-purple-500 bg-clip-text text-transparent">AI, Data & Cybersecurity</span>
-              <br />
-              Solutions for Modern Businesses
-            </h1>
-            <p className="max-w-2xl text-lg text-muted-foreground md:text-xl animate-in fade-in slide-in-from-top-8 duration-1000 ease-out delay-200">
-              We build secure, intelligent data platforms and AI-powered solutions that help companies automate, scale, and make smarter decisions.
-            </p>
-            <div className="flex flex-col justify-center gap-4 sm:flex-row md:justify-start animate-in fade-in slide-in-from-top-8 duration-1000 ease-out delay-300">
-              <Button asChild size="lg" className="group bg-gradient-to-r from-blue-500 to-purple-600 text-white hover:from-blue-600 hover:to-purple-700">
-                <Link href="/contact">
-                  Book Free Consultation <ArrowRight className="ml-2 h-5 w-5 transition-transform group-hover:translate-x-1" />
-                </Link>
-              </Button>
-              <Button asChild size="lg" variant="outline" className="border-blue-400/50 hover:bg-accent hover:border-accent-foreground/50">
-                <Link href="/solutions">
-                  <Play className="mr-2 h-4 w-4 fill-current" />
-                  See Our Solutions
-                </Link>
-              </Button>
-            </div>
-        </div>
-      </section>
-
-      <section id="offerings" className="w-full py-16">
-        <div className="container mx-auto px-4 lg:px-8">
-          <div className="mb-12 text-center animate-in fade-in-up duration-500">
-            <h2 className="font-headline text-3xl font-bold md:text-4xl">Our Core Offerings</h2>
-            <p className="mx-auto mt-4 max-w-2xl text-muted-foreground">Simple, clear, and built for business impact.</p>
-          </div>
-          <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4">
-            {coreOfferings.map((offering, i) => (
-              <div key={offering.title} className="animate-in fade-in-up duration-500" style={{ animationDelay: `${i * 100 + 200}ms`}}>
-                <Link href={offering.href} className="flex">
-                  <Card className="flex w-full transform-gpu flex-col transition-all duration-300 hover:-translate-y-2 hover:shadow-primary/20 hover:shadow-lg">
-                    <CardHeader className="items-center">
-                      {offering.icon}
-                      <CardTitle className="pt-4 text-center text-lg">{offering.title}</CardTitle>
-                    </CardHeader>
-                    <CardContent className="flex-grow">
-                      <p className="text-center text-muted-foreground">{offering.description}</p>
-                    </CardContent>
-                  </Card>
-                </Link>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-      
-      <section id="process" className="w-full py-16">
-        <div className="container mx-auto px-4 lg:px-8">
-          <div className="mb-12 text-center animate-in fade-in-up duration-500">
-            <h2 className="font-headline text-3xl font-bold md:text-4xl">Our Process</h2>
-            <p className="mx-auto mt-4 max-w-2xl text-muted-foreground">A straightforward approach to delivering value.</p>
-          </div>
-          <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4">
-            {processSteps.map((step, i) => (
-              <div key={step.title} className="animate-in fade-in-up duration-500" style={{ animationDelay: `${i * 100 + 200}ms`}}>
-                <Card className="text-center h-full transition-transform duration-300 hover:-translate-y-1">
-                  <CardHeader>
-                    <div className="mx-auto flex h-12 w-12 items-center justify-center rounded-full bg-primary/10 text-xl font-bold text-primary">
-                      {step.step}
-                    </div>
-                    <CardTitle className="pt-4 font-headline text-xl">{step.title}</CardTitle>
-                  </CardHeader>
-                  <CardContent>
-                    <p className="text-muted-foreground">{step.description}</p>
-                  </CardContent>
-                </Card>
-              </div>
-            ))}
-          </div>
-           <div className="mt-12 text-center animate-in fade-in-up duration-500 delay-500">
-            <Button asChild variant="outline">
-              <Link href="/how-it-works">
-                Learn More About Our Process
-                <ArrowRight className="ml-2 h-4 w-4" />
-              </Link>
+    <div className="flex flex-col items-center bg-grid">
+      {/* Hero Section */}
+      <section className="hero-gradient relative flex min-h-[90vh] w-full flex-col items-center justify-center overflow-hidden px-4 py-20 text-center lg:px-8">
+        <div className="absolute inset-0 z-0 bg-background/60 backdrop-blur-[1px]"></div>
+        
+        <div className="relative z-10 flex max-w-5xl flex-col items-center gap-8">
+          <Badge variant="outline" className="animate-in fade-in slide-in-from-bottom-4 duration-1000 border-primary/50 bg-primary/10 px-4 py-1 text-primary">
+            🚀 The Agentic Revolution is Here
+          </Badge>
+          
+          <h1 className="font-headline text-5xl font-extrabold tracking-tight sm:text-7xl lg:text-8xl animate-in fade-in zoom-in-95 duration-1000">
+            Automate Beyond <br />
+            <span className="bg-gradient-to-r from-primary via-purple-400 to-accent bg-clip-text text-transparent">Static Workflows</span>
+          </h1>
+          
+          <p className="max-w-3xl text-xl text-muted-foreground md:text-2xl animate-in fade-in slide-in-from-top-8 duration-1000 delay-300">
+            We build custom AI agents that don't just "chat"—they act. Secure, autonomous, and deeply integrated into your unique business logic.
+          </p>
+          
+          <div className="flex flex-col gap-4 sm:flex-row animate-in fade-in slide-in-from-top-8 duration-1000 delay-500">
+            <Button asChild size="lg" className="h-14 px-8 text-lg font-bold shadow-[0_0_20px_rgba(168,85,247,0.4)] transition-all hover:scale-105 active:scale-95">
+              <Link href="/contact">Build Your AI Agent <ArrowRight className="ml-2" /></Link>
+            </Button>
+            <Button asChild size="lg" variant="outline" className="h-14 border-primary/20 bg-primary/5 px-8 text-lg font-bold backdrop-blur-sm transition-all hover:bg-primary/10">
+              <Link href="/solutions">View Agent Solutions</Link>
             </Button>
           </div>
         </div>
+        
+        {/* Floating background elements */}
+        <div className="absolute top-1/4 left-10 h-64 w-64 rounded-full bg-primary/10 blur-[100px] animate-float"></div>
+        <div className="absolute bottom-1/4 right-10 h-64 w-64 rounded-full bg-accent/10 blur-[100px] animate-float delay-1000"></div>
       </section>
 
-      <section id="why-us" className="w-full bg-secondary/20 py-24">
-        <div className="container mx-auto grid grid-cols-1 items-center gap-12 px-4 md:grid-cols-2 lg:px-8">
-          <div className="space-y-6 animate-in fade-in slide-in-from-left-10 duration-700">
-            <h2 className="font-headline text-3xl font-bold md:text-4xl">Why Work With Us?</h2>
-            <p className="text-lg text-muted-foreground">We build practical and maintainable data solutions that solve real business problems.</p>
-            <ul className="space-y-4">
-              {whyDataverse.map((item, i) => (
-                <li key={item.text} className="flex items-center gap-4 animate-in fade-in-up duration-500" style={{ animationDelay: `${i * 100 + 400}ms`}}>
-                  {item.icon}
-                  <span className="text-lg">{item.text}</span>
-                </li>
-              ))}
-            </ul>
-          </div>
-           <div className="relative h-80 w-full animate-in fade-in slide-in-from-right-10 duration-700">
-             <div className="grid h-full w-full grid-cols-2 grid-rows-2 gap-4">
-                <div className="relative rounded-lg bg-card p-4 shadow-lg transition-transform duration-300 hover:scale-105 animate-in zoom-in-50 duration-500 delay-200">
-                  <h3 className="font-headline text-4xl font-bold text-primary">4+ years</h3>
-                  <p className="text-muted-foreground">Of Data Engineering Experience</p>
-                </div>
-                <div className="relative rounded-lg bg-card p-4 shadow-lg transition-transform duration-300 hover:scale-105 animate-in zoom-in-50 duration-500 delay-400">
-                  <h3 className="font-headline text-4xl font-bold text-primary">100%</h3>
-                  <p className="text-muted-foreground">Focus on Deliverable Solutions</p>
-                </div>
-                <div className="relative col-span-2 rounded-lg bg-card p-4 shadow-lg transition-transform duration-300 hover:scale-105 animate-in zoom-in-50 duration-500 delay-600">
-                  <h3 className="font-headline text-4xl font-bold text-primary">Proven</h3>
-                  <p className="text-muted-foreground">Track Record of Project Success</p>
-                </div>
-             </div>
-           </div>
-        </div>
-      </section>
-
-      <section id="industries" className="w-full py-24">
-        <div className="container mx-auto px-4 lg:px-8">
-          <div className="mb-12 text-center animate-in fade-in-up duration-500">
-            <h2 className="font-headline text-3xl font-bold md:text-4xl">Industries We Serve</h2>
-            <p className="mx-auto mt-4 max-w-2xl text-muted-foreground">Delivering specialized solutions for your unique challenges.</p>
-          </div>
-          <div className="grid grid-cols-2 gap-8 md:grid-cols-3 lg:grid-cols-6">
-            {industries.map((industry, i) => (
-              <div key={industry.name} className="flex flex-col items-center gap-4 text-center animate-in fade-in-up duration-500" style={{ animationDelay: `${i * 100 + 200}ms`}}>
-                <div className="flex h-20 w-20 items-center justify-center rounded-full bg-card shadow-md transition-transform duration-300 hover:scale-110 hover:shadow-primary/20">
-                  {industry.icon}
-                </div>
-                <p className="font-semibold">{industry.name}</p>
+      {/* Quote Section */}
+      <section className="w-full py-20 bg-card/30 border-y border-white/5">
+        <div className="container mx-auto px-4">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-12">
+            {businessQuotes.map((quote, i) => (
+              <div key={i} className="flex flex-col gap-4 animate-in fade-in-up duration-700" style={{ animationDelay: `${i * 200}ms` }}>
+                <Quote className="h-8 w-8 text-primary/40" />
+                <p className="text-xl italic text-foreground/90 leading-relaxed">"{quote.text}"</p>
+                <p className="text-sm font-semibold text-muted-foreground">— {quote.author}</p>
               </div>
             ))}
           </div>
         </div>
       </section>
 
-      <section id="cta" className="w-full bg-secondary/20 py-24">
-        <div className="container mx-auto text-center animate-in fade-in-up duration-700">
-          <h2 className="font-headline text-3xl font-bold md:text-4xl">Ready to improve your data & AI systems?</h2>
-          <p className="mx-auto mt-4 max-w-xl text-lg text-muted-foreground">Let's discuss how we can help you achieve your goals. Your first strategy call is on us.</p>
-          <Button asChild size="lg" className="group mt-8">
-            <Link href="/contact">
-              Schedule a Free Strategy Call <ArrowRight className="ml-2 h-5 w-5 transition-transform group-hover:translate-x-1" />
-            </Link>
+      {/* Offerings Section */}
+      <section className="w-full py-24">
+        <div className="container mx-auto px-4 lg:px-8">
+          <div className="mb-16 text-center max-w-3xl mx-auto">
+            <h2 className="font-headline text-4xl font-bold md:text-5xl mb-6">Agentic Capabilities</h2>
+            <p className="text-xl text-muted-foreground">Moving past simple automation to intelligent agency. Our custom agents are built to solve your most expensive manual bottlenecks.</p>
+          </div>
+          
+          <div className="grid grid-cols-1 gap-8 md:grid-cols-3">
+            {offerings.map((item, i) => (
+              <Link key={i} href={item.href} className="group">
+                <Card className="glow-box h-full border-white/10 bg-card/50 backdrop-blur-md transition-all duration-500 hover:-translate-y-2 hover:border-primary/50">
+                  <CardHeader className="p-8">
+                    <div className="mb-6 flex items-center justify-between">
+                      <div className="rounded-2xl bg-primary/10 p-4 transition-transform group-hover:scale-110 group-hover:bg-primary/20">
+                        {item.icon}
+                      </div>
+                      <Badge variant="secondary" className="bg-primary/10 text-primary group-hover:bg-primary group-hover:text-white transition-colors">
+                        {item.tag}
+                      </Badge>
+                    </div>
+                    <CardTitle className="font-headline text-2xl group-hover:text-primary transition-colors">{item.title}</CardTitle>
+                  </CardHeader>
+                  <CardContent className="px-8 pb-8">
+                    <p className="text-lg text-muted-foreground leading-relaxed">{item.description}</p>
+                  </CardContent>
+                </Card>
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Interactive Process Section */}
+      <section className="w-full py-24 bg-card/20">
+        <div className="container mx-auto px-4 lg:px-8">
+          <div className="flex flex-col lg:flex-row items-center gap-16">
+            <div className="flex-1 space-y-8">
+              <h2 className="font-headline text-4xl font-bold md:text-5xl">Why Agentic Services?</h2>
+              <div className="space-y-6">
+                <div className="flex gap-4">
+                  <div className="mt-1 h-6 w-6 shrink-0 rounded-full bg-primary/20 flex items-center justify-center text-primary text-xs font-bold">1</div>
+                  <div>
+                    <h3 className="text-xl font-bold mb-2">Contextual Understanding</h3>
+                    <p className="text-muted-foreground">Unlike static scripts, our agents understand the nuance of your business data and internal culture.</p>
+                  </div>
+                </div>
+                <div className="flex gap-4">
+                  <div className="mt-1 h-6 w-6 shrink-0 rounded-full bg-primary/20 flex items-center justify-center text-primary text-xs font-bold">2</div>
+                  <div>
+                    <h3 className="text-xl font-bold mb-2">Autonomous Execution</h3>
+                    <p className="text-muted-foreground">They don't just suggest; they take actions within your existing tools (Slack, Email, CRM, Cloud).</p>
+                  </div>
+                </div>
+                <div className="flex gap-4">
+                  <div className="mt-1 h-6 w-6 shrink-0 rounded-full bg-primary/20 flex items-center justify-center text-primary text-xs font-bold">3</div>
+                  <div>
+                    <h3 className="text-xl font-bold mb-2">Self-Improving Loops</h3>
+                    <p className="text-muted-foreground">Every interaction makes the agent smarter, refining its ability to serve your specific business needs.</p>
+                  </div>
+                </div>
+              </div>
+              <Button asChild size="lg" className="mt-8">
+                <Link href="/how-it-works">Our Deployment Process</Link>
+              </Button>
+            </div>
+            <div className="flex-1 relative">
+              <div className="absolute inset-0 bg-primary/20 blur-[120px] rounded-full"></div>
+              <div className="relative rounded-3xl border border-white/10 bg-card p-12 shadow-2xl">
+                <div className="flex flex-col gap-6">
+                   <div className="flex items-center gap-4 p-4 rounded-xl border border-white/5 bg-white/5 animate-in slide-in-from-left-4 duration-500">
+                      <Workflow className="text-primary h-6 w-6" />
+                      <div className="flex-1 h-2 bg-white/10 rounded-full overflow-hidden">
+                        <div className="h-full bg-primary w-2/3 animate-pulse"></div>
+                      </div>
+                   </div>
+                   <div className="flex items-center gap-4 p-4 rounded-xl border border-white/5 bg-white/5 animate-in slide-in-from-left-4 duration-500 delay-200">
+                      <Layers className="text-accent h-6 w-6" />
+                      <div className="flex-1 h-2 bg-white/10 rounded-full overflow-hidden">
+                        <div className="h-full bg-accent w-1/2 animate-pulse"></div>
+                      </div>
+                   </div>
+                   <div className="flex items-center gap-4 p-4 rounded-xl border border-white/5 bg-white/5 animate-in slide-in-from-left-4 duration-500 delay-400">
+                      <Sparkles className="text-purple-400 h-6 w-6" />
+                      <div className="flex-1 h-2 bg-white/10 rounded-full overflow-hidden">
+                        <div className="h-full bg-purple-400 w-4/5 animate-pulse"></div>
+                      </div>
+                   </div>
+                </div>
+                <div className="mt-8 pt-8 border-t border-white/10 text-center">
+                  <p className="text-sm font-mono text-primary animate-pulse tracking-widest uppercase">Agentic Processing Active</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* CTA Section */}
+      <section className="w-full py-32 bg-background border-t border-white/5 overflow-hidden relative">
+        <div className="absolute top-0 left-1/2 -translate-x-1/2 w-full h-full hero-gradient pointer-events-none opacity-50"></div>
+        <div className="container mx-auto px-4 relative z-10 text-center">
+          <h2 className="font-headline text-4xl font-bold md:text-6xl mb-8 leading-tight">Stop Building Chatbots.<br />Start Building Agents.</h2>
+          <p className="mx-auto mt-4 max-w-2xl text-xl text-muted-foreground mb-12">
+            The era of manual process "tax" is over. Empower your team with agents that handle the heavy lifting.
+          </p>
+          <Button asChild size="lg" className="h-16 px-12 text-xl font-bold shadow-[0_0_30px_rgba(168,85,247,0.5)]">
+            <Link href="/contact">Schedule a Free Strategy Call</Link>
           </Button>
         </div>
       </section>
