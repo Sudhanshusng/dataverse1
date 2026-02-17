@@ -11,7 +11,6 @@ import { cn } from '@/lib/utils';
 const navLinks = [
   { href: '/', label: 'Home' },
   { href: '/solutions', label: 'Solutions' },
-  { href: '/how-it-works', label: 'How It Works' },
   { href: '/case-studies', label: 'Case Studies' },
   { href: '/blog', label: 'Blog' },
   { href: '/about', label: 'About' },
@@ -24,19 +23,19 @@ export function Header() {
 
   return (
     <header className="sticky top-0 z-50 w-full border-b border-border/40 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
-      <div className="container mx-auto flex h-16 max-w-7xl items-center justify-between px-4">
+      <div className="container mx-auto flex h-20 max-w-7xl items-center justify-between px-4">
         <Link href="/" className="flex items-center gap-2">
-          <BrainCircuit className="h-7 w-7 text-primary" />
-          <span className="font-headline text-xl font-bold">Dataverse</span>
+          <BrainCircuit className="h-8 w-8 text-primary" />
+          <span className="font-headline text-2xl font-bold tracking-tight">Dataverse</span>
         </Link>
 
-        <nav className="hidden items-center gap-6 md:flex">
+        <nav className="hidden items-center gap-8 md:flex">
           {navLinks.map(({ href, label }) => (
             <Link
               key={href}
               href={href}
               className={cn(
-                'text-sm font-medium transition-colors hover:text-primary',
+                'text-sm font-bold uppercase tracking-widest transition-all hover:text-primary',
                 pathname === href ? 'text-primary' : 'text-muted-foreground'
               )}
             >
@@ -46,8 +45,8 @@ export function Header() {
         </nav>
 
         <div className="flex items-center gap-4">
-          <Button asChild className="hidden md:flex">
-            <Link href="/contact">Book Consultation</Link>
+          <Button asChild className="hidden lg:flex h-11 px-6 font-bold shadow-lg shadow-primary/20">
+            <Link href="/contact">Book Strategy Call</Link>
           </Button>
 
           <Sheet open={isMobileMenuOpen} onOpenChange={setMobileMenuOpen}>
@@ -57,28 +56,22 @@ export function Header() {
                 <span className="sr-only">Open menu</span>
               </Button>
             </SheetTrigger>
-            <SheetContent side="left">
+            <SheetContent side="left" className="bg-background/95 backdrop-blur-xl border-white/5">
               <div className="flex h-full flex-col">
-                <div className="flex items-center justify-between border-b pb-4">
+                <div className="flex items-center justify-between border-b border-white/5 pb-6">
                   <Link href="/" className="flex items-center gap-2">
-                    <BrainCircuit className="h-7 w-7 text-primary" />
-                    <span className="font-headline text-xl font-bold">Dataverse</span>
+                    <BrainCircuit className="h-8 w-8 text-primary" />
+                    <span className="font-headline text-2xl font-bold tracking-tight text-white">Dataverse</span>
                   </Link>
-                   <SheetTrigger asChild>
-                      <Button variant="ghost" size="icon">
-                        <X className="h-6 w-6" />
-                        <span className="sr-only">Close menu</span>
-                      </Button>
-                    </SheetTrigger>
                 </div>
-                <nav className="mt-8 flex flex-col gap-6">
+                <nav className="mt-12 flex flex-col gap-8">
                   {navLinks.map(({ href, label }) => (
                     <Link
                       key={href}
                       href={href}
                       onClick={() => setMobileMenuOpen(false)}
                       className={cn(
-                        'text-lg font-medium transition-colors hover:text-primary',
+                        'text-2xl font-bold tracking-tight transition-colors hover:text-primary',
                         pathname === href ? 'text-primary' : 'text-foreground'
                       )}
                     >
@@ -86,9 +79,9 @@ export function Header() {
                     </Link>
                   ))}
                 </nav>
-                <div className="mt-auto">
-                    <Button asChild className="w-full">
-                        <Link href="/contact" onClick={() => setMobileMenuOpen(false)}>Book Consultation</Link>
+                <div className="mt-auto pb-10">
+                    <Button asChild className="w-full h-14 text-lg font-bold">
+                        <Link href="/contact" onClick={() => setMobileMenuOpen(false)}>Book Strategy Call</Link>
                     </Button>
                 </div>
               </div>
